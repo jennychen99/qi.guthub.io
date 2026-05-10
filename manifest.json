@@ -1,0 +1,13 @@
+{
+  "name": "陪伴之旅",
+  "short_name": "陪伴之旅",
+  "description": "给妈妈的每日照护与陪伴小站",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e4d1b4",
+  "theme_color": "#c9aa82",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

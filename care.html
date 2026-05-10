@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#c9aa82" />
+  <title>陪伴之旅 · 照护页</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="care">
+  <div class="app-shell">
+    <header class="hero compact-hero">
+      <div class="hero-topline">
+        <span>照护页</span>
+        <a class="pill-link" href="settings.html">设置</a>
+      </div>
+      <h1 class="brand-title small-brand">陪伴之旅</h1>
+      <p class="hero-subtitle" id="careGreetingTitle">今天感觉怎么样？</p>
+      <p class="hero-poem">选择身体状态后，我会把今天的休息、饮食和关心话换成更合适的版本。</p>
+    </header>
+
+    <main class="grid page-main">
+      <section class="card card-2x1 status-panel">
+        <div class="card-head"><span class="tag">身体状态</span><span class="mini">选择一项</span></div>
+        <div class="status-grid" id="statusGrid">
+          <button class="status-button active" data-status="good">身体很好</button>
+          <button class="status-button" data-status="tired">有点疲惫</button>
+          <button class="status-button" data-status="cold">感冒</button>
+          <button class="status-button" data-status="fever">发烧</button>
+          <button class="status-button" data-status="heat">上火</button>
+          <button class="status-button" data-status="stomach">肠胃不适</button>
+        </div>
+      </section>
+
+      <section class="card card-2x1">
+        <div class="card-head"><span class="tag">休息建议</span></div>
+        <h2 class="card-title" id="careTitle">今天要稳稳地照顾自己</h2>
+        <ul class="care-list" id="careAdvice"></ul>
+      </section>
+
+      <section class="card card-1x1">
+        <div class="card-head"><span class="tag">饮食</span></div>
+        <h2 class="card-title">适合吃什么</h2>
+        <ul class="care-list" id="careFood"></ul>
+      </section>
+
+      <section class="card card-1x1">
+        <div class="card-head"><span class="tag">注意</span></div>
+        <h2 class="card-title">需要留意</h2>
+        <p class="body-text" id="careNotes"></p>
+      </section>
+
+      <section class="card card-2x1 message-card">
+        <div class="card-head"><span class="tag">关心的话</span><span class="mini">专属照护</span></div>
+        <p class="body-text quote" id="careWords"></p>
+      </section>
+
+      <section class="card card-2x1 medical-boundary">
+        <div class="card-head"><span class="tag">边界提醒</span></div>
+        <p class="body-text">这里提供的是生活照护与陪伴建议，不替代医生诊疗。若出现持续高热、呼吸困难、胸闷、严重头痛、持续呕吐、意识不清或症状明显加重，应及时就医。</p>
+      </section>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="主导航">
+    <a class="nav-item" href="index.html"><span>⌂</span><b>首页</b></a>
+    <a class="nav-item active" href="care.html"><span>♡</span><b>照护</b></a>
+    <a class="nav-item" href="settings.html"><span>⚙</span><b>设置</b></a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

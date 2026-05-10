@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#c9aa82" />
+  <title>陪伴之旅</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <div class="app-shell">
+    <header class="hero hero-home">
+      <div class="hero-topline">
+        <span id="dateText">今天</span>
+        <a class="pill-link" href="settings.html">设置</a>
+      </div>
+      <h1 class="brand-title">陪伴之旅</h1>
+      <p class="hero-subtitle" id="homeGreetingTitle">早上好，妈妈</p>
+      <p class="hero-poem" id="dailyGreeting">愿今天的风也温柔，愿你被生活轻轻照顾。</p>
+    </header>
+
+    <main class="grid page-main">
+      <section class="card card-2x1 weather-card">
+        <div class="card-head">
+          <span class="tag">天气</span>
+          <span class="mini" id="locationText">未设置地址</span>
+        </div>
+        <div class="weather-main">
+          <div>
+            <p class="weather-now" id="weatherNow">正在读取天气</p>
+            <p class="weather-temp" id="weatherTemp">--</p>
+          </div>
+          <div class="weather-mark" id="weatherIcon">☁</div>
+        </div>
+        <p class="body-text" id="weatherDetail">可以在设置页填写城市或区县，天气会更稳定。</p>
+      </section>
+
+      <section class="card card-1x1">
+        <div class="card-head"><span class="tag">穿衣</span></div>
+        <h2 class="card-title">今天穿厚一点还是薄一点</h2>
+        <p class="body-text" id="clothingText">正在根据天气生成建议。</p>
+      </section>
+
+      <section class="card card-2x1">
+        <div class="card-head"><span class="tag">饮食</span><span class="mini">健康食谱</span></div>
+        <h2 class="card-title">今日适合吃什么</h2>
+        <div class="meal-list" id="mealText">
+          <p>正在生成早餐、午餐和晚餐建议。</p>
+        </div>
+      </section>
+
+      <section class="card card-1x1 water-card">
+        <div class="card-head"><span class="tag">喝水</span></div>
+        <h2 class="card-title">慢慢喝够水</h2>
+        <p class="body-text" id="waterText">今天也别等口渴才喝水。</p>
+        <button class="soft-button" id="waterButton">我喝水啦</button>
+        <p class="small-note" id="waterFeedback"></p>
+      </section>
+
+      <section class="card card-1x1 rest-card">
+        <div class="card-head"><span class="tag">休息</span></div>
+        <h2 class="card-title">睡眠与小憩</h2>
+        <p class="body-text" id="sleepText">睡眠提醒生成中。</p>
+        <button class="soft-button" id="notifyButton">开启休息提醒</button>
+      </section>
+
+      <section class="card card-2x1 message-card">
+        <div class="card-head"><span class="tag">一句话</span><span class="mini">像我在旁边</span></div>
+        <h2 class="card-title">今天也请把自己放在心上</h2>
+        <p class="body-text quote" id="personalMessage">妈，先好好吃饭，再慢慢做事。</p>
+      </section>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="主导航">
+    <a class="nav-item active" href="index.html"><span>⌂</span><b>首页</b></a>
+    <a class="nav-item" href="care.html"><span>♡</span><b>照护</b></a>
+    <a class="nav-item" href="settings.html"><span>⚙</span><b>设置</b></a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

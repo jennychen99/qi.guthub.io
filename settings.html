@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#c9aa82" />
+  <title>陪伴之旅 · 设置页</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="icons/icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="settings">
+  <div class="app-shell">
+    <header class="hero compact-hero">
+      <div class="hero-topline">
+        <span>设置页</span>
+        <a class="pill-link" href="index.html">返回首页</a>
+      </div>
+      <h1 class="brand-title small-brand">陪伴之旅</h1>
+      <p class="hero-subtitle">把它调成妈妈专属的小站</p>
+      <p class="hero-poem">建议只填写城市或区县，不填写精确门牌地址。信息保存在当前浏览器本地，不上传到自建服务器。</p>
+    </header>
+
+    <main class="settings-main">
+      <section class="card form-card">
+        <form id="settingsForm">
+          <div class="form-grid">
+            <label class="field">
+              <span>妈妈的称呼</span>
+              <input id="momName" name="momName" placeholder="例如：妈妈 / 老妈 / 王女士" autocomplete="off" />
+            </label>
+
+            <label class="field">
+              <span>城市 / 区县 / 地址关键词</span>
+              <input id="address" name="address" placeholder="例如：武汉 洪山区 / 杭州 西湖区" autocomplete="off" />
+            </label>
+
+            <div class="field field-actions">
+              <span>天气定位</span>
+              <div class="button-row">
+                <button type="button" class="soft-button" id="resolveAddressButton">解析地址</button>
+                <button type="button" class="soft-button ghost" id="useGpsButton">用当前位置</button>
+              </div>
+              <p class="small-note" id="geoResult">尚未解析地址。</p>
+            </div>
+
+            <label class="field">
+              <span>建议入睡时间</span>
+              <input id="sleepTime" name="sleepTime" type="time" value="23:00" />
+            </label>
+
+            <label class="field">
+              <span>建议起床时间</span>
+              <input id="wakeTime" name="wakeTime" type="time" value="07:00" />
+            </label>
+
+            <label class="field">
+              <span>饮食偏好</span>
+              <input id="foodPreference" name="foodPreference" placeholder="例如：清淡、少油、爱喝粥" autocomplete="off" />
+            </label>
+
+            <label class="field">
+              <span>忌口 / 不适合吃</span>
+              <input id="foodAvoid" name="foodAvoid" placeholder="例如：少辣、少糖、少生冷" autocomplete="off" />
+            </label>
+
+            <label class="field wide-field">
+              <span>重点提醒</span>
+              <textarea id="reminderFocus" name="reminderFocus" rows="3" placeholder="例如：记得吃早饭、午后少久坐、晚上早点休息"></textarea>
+            </label>
+
+            <label class="field wide-field">
+              <span>你想每天对她说的话</span>
+              <textarea id="customMessage" name="customMessage" rows="3" placeholder="例如：妈，别总是把自己放在最后，今天也要好好照顾自己。"></textarea>
+            </label>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="primary-button">保存设置</button>
+            <button type="button" class="soft-button ghost" id="resetButton">恢复默认</button>
+          </div>
+          <p class="small-note" id="saveResult"></p>
+        </form>
+      </section>
+
+      <section class="card form-card">
+        <div class="card-head"><span class="tag">部署提示</span></div>
+        <h2 class="card-title">如何变成稳定网址</h2>
+        <p class="body-text">把整个文件夹上传到 GitHub，然后开启 GitHub Pages；或者导入到 Vercel/Netlify 部署。部署后网址保持不变，后续你更新代码，妈妈仍访问同一个链接。</p>
+        <p class="body-text">如果想像 App 一样放到手机桌面，部署到 HTTPS 网址后，用手机浏览器打开，再选择“添加到主屏幕”。</p>
+      </section>
+    </main>
+  </div>
+
+  <nav class="bottom-nav" aria-label="主导航">
+    <a class="nav-item" href="index.html"><span>⌂</span><b>首页</b></a>
+    <a class="nav-item" href="care.html"><span>♡</span><b>照护</b></a>
+    <a class="nav-item active" href="settings.html"><span>⚙</span><b>设置</b></a>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
